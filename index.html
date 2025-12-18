@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do</title>
+
+  <!-- favicon (SVG base64 / data URL, работает в Chrome) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+      <rect width='100' height='100' rx='22' fill='%233A2A6F'/>
+      <path d='M30 52 L45 67 L72 34'
+            fill='none'
+            stroke='white'
+            stroke-width='10'
+            stroke-linecap='round'
+            stroke-linejoin='round'/>
+    </svg>"
+  >
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>To-Do</h1>
+      <div class="stats" id="stats">0 tasks • 0 completed</div>
+    </header>
+
+    <div class="row">
+      <input id="inp" placeholder="New task… (Enter)" maxlength="120" />
+      <button id="add">Add</button>
+    </div>
+
+    <div class="row row2">
+      <div class="tabs" id="tabs">
+        <button data-f="all" class="on">All</button>
+        <button data-f="active">Active</button>
+        <button data-f="done">Done</button>
+      </div>
+      <button id="clear" class="ghost">Clear done</button>
+    </div>
+
+    <ul id="list" class="list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
